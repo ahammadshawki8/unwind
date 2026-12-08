@@ -201,9 +201,9 @@ Every rule that decides a score runs on the server. The client only draws, plays
 
 ## How we built it
 
-![Poster: the post with an inline splash and a React game webview, the Devvit server with Hono and 25 API routes, and Redis, with the scheduler, Reddit API, media, realtime and notifications below](https://ahammadshawki8.github.io/panaroma/files/d497d3f6-7f3d-4b35-b72a-e86c2ea5a2fe.png)
+![Architecture diagram: the player opens the post, the inline splash leads to the game webview (React 19, Canvas 2D, Web Audio), which calls the Devvit server (Hono, 25 API routes) for peek, move, guess and solve; the server reads and writes Redis, the scheduler posts the daily knot at 00:00 UTC, and the server uses the Reddit API, media, realtime and notifications](https://ahammadshawki8.github.io/panaroma/files/87dfa577-daef-497b-8832-d5391ed188bd.png)
 
-_Devvit Web, end to end._
+_One post in the feed. Every rule on the server._
 
 ### The post and the game
 
