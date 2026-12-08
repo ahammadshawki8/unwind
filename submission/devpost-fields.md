@@ -8,6 +8,14 @@ Unwind
 
 Every knot hides a little wonder. A calm daily puzzle on Reddit: untangle today's knot, name the hidden picture as early as you dare, and watch the embroidery come alive.
 
+## Reddit usernames
+
+u/ahammadshawki8, u/Ahnaf_Jamil, u/<Ashfaq's username>
+
+## Ported game
+
+No. Original game link: N/A
+
 ## Category
 
 Best Daily Game

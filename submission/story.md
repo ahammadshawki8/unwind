@@ -318,8 +318,8 @@ devvit, devvit-web, reddit-api, redis, react, typescript, hono, vite, node.js, c
 
 ## Team
 
-- **Shawki:** game design, the client, the board renderer, sound, art and the mascot.
-- **Ahnaf:** the Devvit server, Redis data, scheduler jobs, game rules and fair play.
+- **Ahammad Shawki** (u/ahammadshawki8): game design, the client, the board renderer, sound, art and the mascot.
+- **Ahnaf Jamil** (u/Ahnaf_Jamil): the Devvit server, Redis data, scheduler jobs, game rules and fair play.
 - **Ashfaq:** testing on Reddit and the demo film.
 
 Unwind. Every knot hides a little wonder.
