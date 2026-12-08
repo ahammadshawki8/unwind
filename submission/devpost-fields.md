@@ -30,16 +30,21 @@ devvit, devvit-web, reddit-api, redis, react, typescript, hono, vite, node.js, c
 
 ## Image gallery (upload in this order)
 
-1. Cover poster: https://ahammadshawki8.github.io/panaroma/files/cb671892-bce4-4903-b06d-fc15dd1766e1.png
-2. Live on r/Unwindit: https://ahammadshawki8.github.io/panaroma/files/0cae2ac5-7726-4704-b9b0-0e050b93eef1.png
-3. One round: https://ahammadshawki8.github.io/panaroma/files/93dcfc7c-8c56-4554-ab0e-7f0b5b87e40a.png
-4. Reveal and result card: https://ahammadshawki8.github.io/panaroma/files/fa229d0a-eaa4-4286-ae75-ee7fb3b0c619.png
-5. Share card and calendar: https://ahammadshawki8.github.io/panaroma/files/f8f5851e-814f-449b-87b1-7bd03c92f426.png
-6. Scoring: https://ahammadshawki8.github.io/panaroma/files/2b4e273d-26a2-449c-a927-0220159871b0.png
-7. Community loop: https://ahammadshawki8.github.io/panaroma/files/76097e0d-2e46-4b69-b07b-6cb5d96aea89.png
-8. Architecture: https://ahammadshawki8.github.io/panaroma/files/d497d3f6-7f3d-4b35-b72a-e86c2ea5a2fe.png
+All files are in `submission/media/gallery/`: 3:2 ratio, under 5 MB each.
 
-(Local copies: submission/media/posters and submission/media/stills.)
+1. `01-cover.jpg`: Unwind logo, tagline and the finished whale
+2. `02-live-on-reddit.jpg`: the game running in a post on r/Unwindit
+3. `11-untangle-and-guess.gif`: untangling, the picture appearing, guessing whale
+4. `12-comes-alive.gif`: the embroidery peels off and comes alive
+5. `03-how-a-round-works.jpg`: one round in five steps
+6. `04-reveal-and-result.jpg`: the reveal and the result card
+7. `05-share-and-calendar.jpg`: the spoiler-free share card and the past knots calendar
+8. `06-scoring.jpg`: points for nerve, up to 1000
+9. `07-community.jpg`: the daily loop and community-made knots
+10. `13-knot-maker.gif`: drawing a knot in the knot maker
+11. `08-architecture.jpg`: Devvit Web, end to end
+12. `09-why-daily.jpg`: why a daily puzzle on Reddit, with sources
+13. `10-different.jpg`: what makes Unwind different
 
 ## Testing instructions
 

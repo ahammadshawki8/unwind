@@ -1,0 +1,54 @@
+@font-face { font-family: 'Fredoka'; src: url(fredoka.woff2) format('woff2'); font-weight: 300 700; }
+@font-face { font-family: 'Nunito'; src: url(nunito-700.woff2) format('woff2'); font-weight: 700; }
+@font-face { font-family: 'Nunito'; src: url(nunito-800.woff2) format('woff2'); font-weight: 800; }
+
+:root {
+  --ink: #1b2238;
+  --ocean: #2d6a9f;
+  --sky: #5e9bd1;
+  --haze: #8db4de;
+  --cream: #fff9f1;
+  --mist: #dce9f5;
+  --foam: #a9c6e2;
+  --muted: #5a6b86;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1280px; overflow: hidden; }
+body {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255,255,255,0.75), transparent 38%),
+    radial-gradient(circle at 88% 85%, rgba(255,255,255,0.55), transparent 40%),
+    linear-gradient(160deg, #e8f1fa 0%, #d3e4f4 55%, #c4d9ef 100%);
+  padding: 96px 120px;
+  display: flex;
+  flex-direction: column;
+}
+h1, h2, .num, .wordmark { font-family: 'Fredoka', sans-serif; }
+.eyebrow { font-size: 30px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ocean); font-weight: 800; }
+.eyebrow::before { content: ''; display: inline-block; width: 56px; height: 0; border-top: 5px dashed var(--sky); vertical-align: middle; margin-right: 20px; }
+h1 { font-size: 84px; font-weight: 600; line-height: 1.05; margin-top: 22px; letter-spacing: -0.01em; }
+.sub { font-size: 34px; color: var(--muted); margin-top: 18px; line-height: 1.35; }
+.foot { margin-top: auto; display: flex; align-items: center; gap: 18px; font-size: 28px; color: var(--ocean); }
+.foot svg { width: 52px; height: 52px; }
+.foot b { font-family: 'Fredoka'; font-weight: 600; font-size: 38px; }
+.card {
+  background: var(--cream);
+  border-radius: 36px;
+  box-shadow: 0 18px 50px rgba(27, 34, 56, 0.12), 0 2px 0 rgba(255,255,255,0.8) inset;
+  padding: 44px 40px;
+}
+.stitch { border: 4px dashed var(--foam); }
+.row { display: flex; gap: 40px; }
+.num { font-size: 120px; font-weight: 600; color: var(--ocean); line-height: 1; }
+.label { font-size: 32px; line-height: 1.3; margin-top: 16px; }
+.src { font-size: 22px; color: var(--muted); margin-top: 18px; }
+.arrow { flex: 0 0 auto; align-self: center; width: 70px; height: 4px; border-top: 6px dashed var(--sky); position: relative; }
+.arrow::after { content: ''; position: absolute; right: -6px; top: -15px; border: 12px solid transparent; border-left: 18px solid var(--sky); }
+.step { flex: 1; text-align: center; padding: 40px 26px; }
+.step .dot { width: 92px; height: 92px; border-radius: 50%; background: var(--mist); display: grid; place-items: center; margin: 0 auto 26px; font-family: 'Fredoka'; font-weight: 600; font-size: 46px; color: var(--ocean); }
+.step h2 { font-size: 40px; font-weight: 600; }
+.step p { font-size: 26px; color: var(--muted); margin-top: 14px; line-height: 1.35; }
+body{padding:170px 120px 100px}
