@@ -320,6 +320,7 @@ devvit, devvit-web, reddit-api, redis, react, typescript, hono, vite, node.js, c
 
 - **Ahammad Shawki** (u/ahammadshawki8): game design, the client, the board renderer, sound, art and the mascot.
 - **Ahnaf Jamil** (u/Ahnaf_Jamil): the Devvit server, Redis data, scheduler jobs, game rules and fair play.
-- **Ashfaq:** testing on Reddit and the demo film.
+- **Nourin Richi:** finding the idea, designing the knot drawings and the documentation.
+- **Mohammad Ashfaqul Hasan:** testing on Reddit and the demo film.
 
 Unwind. Every knot hides a little wonder.
