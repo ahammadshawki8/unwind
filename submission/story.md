@@ -1,8 +1,16 @@
 # Unwind: every knot hides a little wonder
 
-**Unwind is a calm daily puzzle on Reddit: untangle today's knot of thread, name the hidden picture as early as you dare, and watch the finished embroidery come alive, together with the whole community.**
+**Unwind is a calm daily puzzle on Reddit. You untangle a knot of thread, guess the picture hidden inside it, and watch that picture come to life.**
 
-Every day at midnight UTC, r/Unwindit gets one new knot: a tangle of blue thread on a linen hoop. Every pin has one true home. Pick one up and a warm halo and a note sliding into tune tell you how close you are. Sew pins home and the closed parts of the drawing fill with satin, so the picture slowly paints itself. Call it early for more points, finish before the music ends, then share a spoiler-free result card in the comments and come back tomorrow. It is built end to end on Devvit Web: a React game in the post, a Hono server on Devvit, Redis, the scheduler, realtime, media uploads, notifications and the Reddit API.
+Every day, r/Unwindit gets one new knot. It looks like a messy tangle of blue thread, but it is really a drawing, such as a whale or a bird, all mixed up.
+
+1. **Untangle.** Drag each pin back to its home. A glow and a musical note tell you when you are getting close.
+2. **Watch it appear.** As pins go home, parts of the drawing fill in, so the picture slowly shows itself.
+3. **Guess early.** Name the picture before it is finished. The sooner you guess right, the more points you get.
+4. **See it come alive.** When the last pin is home, the drawing peels off and moves: the whale swims, the bird flies.
+5. **Share and come back.** Post a result card in the comments (it never shows the answer), compare scores, and return tomorrow for a new knot.
+
+It is built entirely on Reddit's developer platform, Devvit Web: the game runs inside the post, and a Devvit server with Redis handles scores, daily posts, comments, reminders and the live player count.
 
 ![Unwind poster: the unwind logo, the tagline Every knot hides a little wonder, and a finished whale embroidery on a linen hoop](https://ahammadshawki8.github.io/panaroma/files/cb671892-bce4-4903-b06d-fc15dd1766e1.png)
 
