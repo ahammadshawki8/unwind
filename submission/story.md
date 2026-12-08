@@ -318,9 +318,9 @@ devvit, devvit-web, reddit-api, redis, react, typescript, hono, vite, node.js, c
 
 ## Team
 
-- **Ahammad Shawki** (u/ahammadshawki8): game design, the client, the board renderer, sound, art and the mascot.
+- **Ahammad Shawki** (u/ahammadshawki8): game design, the client, the board renderer, sound and the game engine.
 - **Ahnaf Jamil** (u/Ahnaf_Jamil): the Devvit server, Redis data, scheduler jobs, game rules and fair play.
-- **Nourin Richi:** finding the idea, designing the knot drawings and the documentation.
+- **Nourin Richi:** the idea, the knot drawings, the brand and Purl, the documentation and the Devpost story.
 - **Mohammad Ashfaqul Hasan:** testing on Reddit and the demo film.
 
 Unwind. Every knot hides a little wonder.
